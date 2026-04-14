@@ -28,3 +28,4 @@ spec:
           value: "user"
         - name: MYSQL_PASSWORD
           value: "password"
+# ReplicaSet manifests for webapp and MySQL
