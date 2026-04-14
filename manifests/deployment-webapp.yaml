@@ -30,3 +30,4 @@ spec:
           value: "password"
         - name: DATABASE
           value: "employees"
+# Deployment manifests

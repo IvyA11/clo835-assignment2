@@ -28,3 +28,4 @@ spec:
           value: "user"
         - name: MYSQL_PASSWORD
           value: "password"
+# Deployment manifests
