@@ -31,3 +31,4 @@ spec:
         - name: DATABASE
           value: "employees"
 # Deployment manifests
+# Updated to v2
